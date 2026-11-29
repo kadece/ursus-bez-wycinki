@@ -102,6 +102,22 @@ nav a{text-decoration:none;font-size:15px;font-weight:500;padding:10px 0}nav a:h
 [data-s=loss] .lp .pp{fill:none}
 .legend .l-r,.legend .l-p,.legend .l-n{display:none}
 [data-s=office] .l-p,[data-s=loss] .l-p,[data-s=both] .l-p,[data-s=office] .l-n,[data-s=loss] .l-n,[data-s=both] .l-n,[data-s=ours] .l-r,[data-s=both] .l-r{display:flex!important}
+/* flyover */
+.fly{background:var(--forest);color:#e6f0e9}
+.fly .kicker{color:#9fc2ad}.fly h2{color:#fff}.fly .intro{color:#bcd3c5}
+.flygrid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.player{position:relative;aspect-ratio:16/9;border-radius:24px;overflow:hidden;background:radial-gradient(120% 120% at 20% 0%,#1d5a41,#071d15);box-shadow:0 30px 60px -30px #000a}
+.player button{position:absolute;inset:0;width:100%;border:0;background:none;color:#fff;cursor:pointer;display:grid;place-items:center;font:inherit}
+.player button span{display:grid;place-items:center;width:84px;height:84px;border-radius:50%;background:var(--lime);transition:transform .25s}
+.player button:hover span{transform:scale(1.08)}
+.player button:focus-visible{outline:3px solid var(--lime);outline-offset:-6px}
+.player small{position:absolute;left:22px;bottom:18px;font-size:14px;color:#cfe3d6}
+.player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.flyfacts{list-style:none;margin:22px 0 0;padding:0}
+.flyfacts li{padding:12px 0;border-top:1px solid #ffffff1f;color:#bcd3c5;font-size:16px}
+.flyfacts b{color:#fff}
+.yt{display:inline-block;margin-top:18px;color:var(--lime);font-weight:600}
+@media(max-width:860px){.flygrid{grid-template-columns:minmax(0,1fr)}}
 /* bento */
 .bento{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px;margin-top:36px}
 .tile{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:28px;grid-column:span 2;display:flex;flex-direction:column}
@@ -188,7 +204,7 @@ footer h2{color:#fff;font-size:clamp(28px,4vw,46px)}footer h2 span{color:var(--l
 <body>
 <nav><div class="wrap">
  <a class="brand" href="#top"><i></i>Ursus bez wycinki</a>
- <a href="#mapa">Mapa</a><a href="#argumenty">Argumenty</a><a href="#propozycja">Propozycja</a><a href="#wizualizacje" class="hide">Wizualizacje</a><a href="#zrodla" class="hide">Źródła</a>
+ <a href="#mapa">Mapa</a><a href="#przelot" class="hide">Przelot</a><a href="#argumenty">Argumenty</a><a href="#propozycja">Propozycja</a><a href="#wizualizacje" class="hide">Wizualizacje</a><a href="#zrodla" class="hide">Źródła</a>
 </div></nav>
 
 <header class="hero" id="top">
@@ -271,7 +287,7 @@ footer h2{color:#fff;font-size:clamp(28px,4vw,46px)}footer h2 span{color:var(--l
    <div class="step" data-s="loss" id="s-loss"><div class="card">
     <div class="tag"><i style="background:var(--red)"></i>Koszt</div>
     <h3>Przeniesiona jezdnia to pas wycinki przez środek parku</h3>
-    <p>Pod budowę ma pójść <b>ponad 200 drzew</b>, w tym duże, wieloletnie okazy. Park zostanie przecięty ulicą, a w najgorszym scenariuszu jego południowa część skurczy się do <b>4,2 ha</b> w trzech kawałkach. Nowe nasadzenia dadzą tyle cienia co dzisiejsze drzewa dopiero za kilkadziesiąt lat.</p>
+    <p>Większa część <b>zadrzewionego korytarza między Warszawską a Posagiem 7 Panien</b> zostanie wycięta pod przeniesienie Nowo-Gierdziejewskiego. To <b>ponad 200 drzew</b>, w tym duże, wieloletnie okazy. Park zostanie przecięty ulicą, a w najgorszym scenariuszu jego południowa część skurczy się do <b>4,2 ha</b> w trzech kawałkach. Nowe nasadzenia dadzą tyle cienia co dzisiejsze drzewa dopiero za kilkadziesiąt lat.</p>
    </div></div>
    <div class="step" data-s="ours" id="s-ours"><div class="card">
     <div class="tag"><i style="background:var(--red)"></i>Nasza propozycja</div>
@@ -287,11 +303,27 @@ footer h2{color:#fff;font-size:clamp(28px,4vw,46px)}footer h2 span{color:var(--l
  </div>
 </div></section>
 
+<section class="band fly" id="przelot"><div class="wrap flygrid">
+ <div class="player" id="player">
+  <button type="button" id="playbtn" aria-label="Odtwórz nagranie z przelotu nad Eko Parkiem"><span><svg width="30" height="30" viewBox="0 0 22 22" aria-hidden="true"><path d="M6 3l13 8-13 8z" fill="#0b2a1f"/></svg></span><small>Eko Park Ursus · wrzesień 2026 · 2:05</small></button>
+ </div>
+ <div>
+  <p class="kicker">Z lotu ptaka · wrzesień 2026</p>
+  <h2>Korytarz drzew, który ma zniknąć</h2>
+  <p class="intro">Przelot nad tzw. rezerwą pod ul. Nowo-Gierdziejewskiego. Większa część zadrzewionego korytarza między Warszawską a Posagiem 7 Panien zostanie wycięta pod przeniesienie drogi.</p>
+  <ul class="flyfacts">
+   <li><b>200+ drzew</b> do wycinki według dostępnych danych</li>
+   <li><b>Pas przez środek parku</b> zamiast ciągłej zieleni</li>
+  </ul>
+  <a class="yt" href="https://www.youtube.com/watch?v=IGrcbhbDwoQ" target="_blank" rel="noopener">Obejrzyj na YouTube ↗</a>
+ </div>
+</div></section>
+
 <section class="band" id="argumenty"><div class="wrap">
  <p class="kicker">Dlaczego mówimy „nie”</p>
  <h2>Siedem argumentów przeciw Nowo-Gierdziejewskiego</h2>
  <div class="bento">
-  <div class="tile w3 dark"><div class="fig-n">200+</div><h3>Park traci najcenniejsze drzewa</h3><p>Pod przeniesioną jezdnię ma pójść <b>ponad 200 drzew</b>. Na papierze park rośnie, ale duże drzewa, które dają cień i chłodzą okolicę, znikną i nie da się ich szybko zastąpić.</p></div>
+  <div class="tile w3 dark"><div class="fig-n">200+</div><h3>Park traci najcenniejsze drzewa</h3><p>Pod przeniesioną jezdnię ma pójść <b>ponad 200 drzew</b>, czyli większa część zadrzewionego korytarza między Warszawską a Posagiem 7 Panien. Na papierze park rośnie, ale duże drzewa, które dają cień i chłodzą okolicę, znikną i nie da się ich szybko zastąpić.</p></div>
   <div class="tile w3"><div class="fig-n">760 <small>+ 440 poj./h</small></div><h3>Bez ul. Taylora czeka nas korek</h3><p>Analizy ruchu zakładały, że w 2030 r. Gierdziejewskiego obsłuży do <b>760 pojazdów na godzinę</b>, a <b>440</b> przejmie ul. Taylora. Taylora nie ma: dzielnica czeka na dewelopera, a tymczasowy przejazd jest niezgodny z planem miejscowym. W 2024 r. ruch wynosił 625 pojazdów na godzinę.</p></div>
   <div class="tile"><div class="fig-n" style="color:var(--vio)">0</div><h3>Buspasów do metra</h3><p>Gierdziejewskiego ma być kluczowym dojazdem autobusów do stacji metra Karolin. Przeniesiona ulica ma mieć ten sam przekrój co dziś, więc autobusy będą stały w tej samej kolejce spod wiaduktu.</p></div>
   <div class="tile"><div class="fig-n" style="color:var(--amber)">20+ <small>lat</small></div><h3>Bazar to część dzielnicy</h3><p>Dla wielu mieszkańców, zwłaszcza seniorów, to miejsce codziennych zakupów. Według dokumentacji przetargowej nowy plac przy Traktorzystów będzie miał <b>mniej pawilonów i nie będzie zadaszony</b>.</p></div>
@@ -410,6 +442,8 @@ footer h2{color:#fff;font-size:clamp(28px,4vw,46px)}footer h2 span{color:var(--l
  const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting)set(e.target.dataset.s)},{rootMargin:'-45% 0px -45% 0px'});
  steps.forEach(s=>io.observe(s));
  dots.forEach(b=>b.addEventListener('click',()=>{set(b.dataset.go);document.getElementById('s-'+b.dataset.go).scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'center'})}));
+ const pb=document.getElementById('playbtn');
+ pb.addEventListener('click',()=>{const f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/IGrcbhbDwoQ?autoplay=1&rel=0';f.title='Eko Park Ursus – wrzesień 2026';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;document.getElementById('player').replaceChildren(f)});
 }
 </script>
 </body>
