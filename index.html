@@ -128,6 +128,21 @@ nav a{text-decoration:none;font-size:15px;font-weight:500;padding:10px 0}nav a:h
 .fig-n small{font-size:.42em;letter-spacing:0;font-weight:700}
 .tile p{color:var(--mute);font-size:16px;margin:0}.tile p b{color:inherit;font-weight:600}
 .tile:not(.dark) p b{color:var(--ink)}
+/* vote */
+.vgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:36px}
+.vcard{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:24px 26px}
+.vcard.dark{background:var(--forest);color:#e6f0e9;border-color:transparent}
+.vcard .fig-n{margin-bottom:10px}
+.vcard h3{font-size:16px;color:var(--mute);margin-bottom:12px}
+.vcard.dark h3{color:#a9c3b4}
+.vcard p{color:var(--mute);font-size:15px}
+.vcard.dark .fig-n{color:var(--lime)}
+.vnames{list-style:none;margin:0;padding:0;font-size:16px}
+.vnames li{padding:10px 0;border-top:1px solid var(--line);color:var(--mute)}
+.vnames li:first-child{border-top:0}
+.vnames li b{color:var(--ink);font-weight:600}
+.vnames.no li b{color:var(--red)}
+.vempty{padding:10px 0 0;color:var(--mute);font-size:15px}
 /* proposal */
 .prop{background:var(--card);border-block:1px solid var(--line)}
 .pgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,80px);align-items:start}
@@ -184,7 +199,7 @@ details p{margin-bottom:16px}
 .src span{display:block;color:var(--mute);font-size:14px}
 footer{background:var(--forest);color:#a9c3b4;font-size:15px;padding:56px 0}
 footer h2{color:#fff;font-size:clamp(28px,4vw,46px)}footer h2 span{color:var(--lime)}
-@media(max-width:1000px){.bento{grid-template-columns:repeat(2,minmax(0,1fr))}.tile,.tile.w3{grid-column:span 1}.pgrid,.media{grid-template-columns:minmax(0,1fr)}.tl{grid-template-columns:repeat(2,minmax(0,1fr))}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:1000px){.bento{grid-template-columns:repeat(2,minmax(0,1fr))}.tile,.tile.w3{grid-column:span 1}.pgrid,.media{grid-template-columns:minmax(0,1fr)}.tl{grid-template-columns:repeat(2,minmax(0,1fr))}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.vgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:860px){
  .story{display:block}
  .sticky{top:56px;height:54vh;z-index:2;margin:0 calc(-1*max(5vw,18px))}
@@ -197,14 +212,14 @@ footer h2{color:#fff;font-size:clamp(28px,4vw,46px)}footer h2 span{color:var(--l
  .viz{grid-template-columns:minmax(0,1fr)}
  .tx text{font-size:20px}.t-ha{font-size:26px!important}
 }
-@media(max-width:560px){.bento{grid-template-columns:minmax(0,1fr)}.tl{grid-template-columns:minmax(0,1fr)}nav .hide{display:none}.stat{padding:16px}table{font-size:13px}}
+@media(max-width:560px){.bento{grid-template-columns:minmax(0,1fr)}.tl{grid-template-columns:minmax(0,1fr)}nav .hide{display:none}.stat{padding:16px}table{font-size:13px}.vgrid{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){.lp,.lr,.nr,.corr,.tx text,.bz,.step .card,.trees circle{transition:none}}
 </style>
 </head>
 <body>
 <nav><div class="wrap">
  <a class="brand" href="#top"><i></i>Ursus bez wycinki</a>
- <a href="#mapa">Mapa</a><a href="#przelot" class="hide">Przelot</a><a href="#argumenty">Argumenty</a><a href="#propozycja">Propozycja</a><a href="#wizualizacje" class="hide">Wizualizacje</a><a href="#zrodla" class="hide">Źródła</a>
+ <a href="#mapa">Mapa</a><a href="#przelot" class="hide">Przelot</a><a href="#argumenty">Argumenty</a><a href="#glosowanie">Głosowanie</a><a href="#propozycja">Propozycja</a><a href="#wizualizacje" class="hide">Wizualizacje</a><a href="#zrodla" class="hide">Źródła</a>
 </div></nav>
 
 <header class="hero" id="top">
@@ -330,6 +345,50 @@ footer h2{color:#fff;font-size:clamp(28px,4vw,46px)}footer h2 span{color:var(--l
   <div class="tile"><div class="fig-n">1,44 <small>ha</small></div><h3>Za drogie jak na efekt</h3><p>Inwestycja kosztuje <b>kilkadziesiąt milionów złotych</b>. Prawdziwy przyrost parku to głównie bazar z parkingiem (1,44 ha). Samo przeniesienie jezdni daje tylko ok. 1500 m².</p></div>
   <div class="tile w3"><div class="fig-n" style="color:var(--ink)">2014</div><h3>Plan sprzed dekady</h3><p>Bazar likwiduje się na podstawie <b>planu miejscowego z 2014 roku</b>. Od tego czasu w Ursusie powstały całe nowe osiedla, a potrzeby mieszkańców się zmieniły.</p></div>
   <div class="tile w3"><div class="fig-n" style="color:var(--ink)">2000+</div><h3>Mieszkańcy już się wypowiedzieli</h3><p>Jesienią 2024 r. mieszkańcy protestowali za zachowaniem dużych drzew. Petycję za pozostawieniem bazaru podpisało <b>ponad 2000 osób</b> i trafiła ona do radnych miasta.</p></div>
+ </div>
+</div></section>
+
+<section class="band" id="glosowanie"><div class="wrap">
+ <p class="kicker">Wynik głosowania w Radzie Dzielnicy Ursus</p>
+ <h2>Kto głosował przeciw bazarowi?</h2>
+ <p class="intro">Podczas sesji Rady Dzielnicy Ursus radni głosowali w sprawie bazaru. Wynik: <b>14 głosów za, 7 przeciw, 0 wstrzymujących się, 2 nieobecnych</b>. Poniżej zapis z systemu eSesja z listą imienną — oto radni, którzy zagłosowali przeciw bazarowi.</p>
+ <div class="vgrid">
+  <div class="vcard dark"><div class="fig-n">7<small> / 14</small></div><h3>Głosy przeciw bazarowi</h3>
+   <ul class="vnames no">
+    <li><b>BĄKOWSKI Karol</b></li>
+    <li><b>DRATKIEWICZ Stanisław</b></li>
+    <li><b>GRYLAK Dariusz</b></li>
+    <li><b>MUCHA Marek</b></li>
+    <li><b>PUCHALSKI Grzegorz</b></li>
+    <li><b>SMERCZYŃSKI Paweł</b></li>
+    <li><b>SOWIŃSKA Karolina</b></li>
+   </ul>
+  </div>
+  <div class="vcard"><div class="fig-n" style="color:var(--forest)">14</div><h3>Głosy „za”</h3>
+   <ul class="vnames">
+    <li>CEGIELKA Krzysztof</li>
+    <li>CHMIELEWSKI Adam</li>
+    <li>DILIS Paweł</li>
+    <li>FALISZEWSKI Robert</li>
+    <li>KRAŚNIEWICZ Dariusz</li>
+    <li>KRZEMIEŃ Wiesław</li>
+    <li>KURZYŃSKA Magdalena</li>
+    <li>ŁĄCZYKOWSKA Magdalena</li>
+    <li>MARKOWSKI Kazimierz</li>
+    <li>NIŻEWSKA Kinga</li>
+    <li>PASTOR Dariusz</li>
+    <li>PEŁKA Piotr</li>
+    <li>TOKARSKA Joanna</li>
+    <li>WIĘCKOWSKA Aleksandra</li>
+   </ul>
+  </div>
+  <div class="vcard"><div class="fig-n" style="color:var(--mute)">0</div><h3>Wstrzymało się</h3><p class="vempty">Żaden z radnych nie wstrzymał się od głosu.</p></div>
+  <div class="vcard"><div class="fig-n" style="color:var(--mute)">2</div><h3>Nieobecni</h3>
+   <ul class="vnames">
+    <li>DAUKSZEWICZ Krzysztof</li>
+    <li>NEJMAN Łukasz</li>
+   </ul>
+  </div>
  </div>
 </div></section>
 
