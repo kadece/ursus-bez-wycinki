@@ -136,8 +136,12 @@ nav a{text-decoration:none;font-size:15px;font-weight:500;padding:10px 0}nav a:h
 .vcard h3{font-size:16px;color:var(--mute);margin-bottom:12px}
 .vcard.dark h3{color:#a9c3b4}
 .vcard.dark .fig-n{color:var(--lime)}
-.vcard.dark .vnames li{color:#f2f7f3}
-.vcard.dark .vnames li b{color:#fff}
+.vcard.dark .vnames li,.vcard.good .vnames li,.vcard.bad .vnames li{color:#f2f7f3}
+.vcard.dark .vnames li b,.vcard.good .vnames li b,.vcard.bad .vnames li b{color:#fff}
+.vcard.good{background:#1f9d55;border-color:transparent;color:#eefaf1}
+.vcard.bad{background:var(--red);border-color:transparent;color:#fdecea}
+.vcard.good .fig-n{color:#fff}.vcard.bad .fig-n{color:#fff}
+.vcard.good h3,.vcard.bad h3{color:#ffffffb3}
 .vnames{list-style:none;margin:0;padding:0;font-size:16px}
 .vnames li{display:flex;align-items:center;gap:10px;padding:10px 0;border-top:1px solid var(--line);color:var(--mute)}
 .vnames li:first-child{border-top:0}
@@ -359,7 +363,20 @@ footer h2{color:#fff;font-size:clamp(28px,4vw,46px)}footer h2 span{color:var(--l
  <h2>Kto głosował przeciw bazarowi?</h2>
  <p class="intro">3 grudnia 2026 r. Rada Dzielnicy Ursus przyjęła stanowisko w sprawie przeniesienia bazaru. Za stanowiskiem — czyli przeciw bazarowi w obecnym miejscu — zagłosowało <b>14 radnych</b>, przeciw (za zachowaniem bazaru) — <b>7 radnych</b>, nikt się nie wstrzymał, dwóch radnych było nieobecnych. Poniżej zapis z systemu eSesja z listą imienną.</p>
  <div class="vgrid">
-  <div class="vcard dark"><div class="fig-n">14</div><h3>Przeciw bazarowi (głosy „za” stanowiskiem)</h3>
+  <div class="vcard good"><div class="fig-n">7</div><h3>Za zachowaniem bazaru (głosy „przeciw”)</h3>
+   <ul class="vnames">
+    <li class="grp">PiS</li>
+    <li><i class="c-pis"></i>Dratkiewicz</li>
+    <li><i class="c-pis"></i>Grylak</li>
+    <li><i class="c-pis"></i>Mucha</li>
+    <li><i class="c-pis"></i>Puchalski</li>
+    <li><i class="c-pis"></i>Smereczyński</li>
+    <li class="grp">BiZU</li>
+    <li><i class="c-bizu"></i>Bąkowski</li>
+    <li><i class="c-bizu"></i>Sowińska</li>
+   </ul>
+  </div>
+  <div class="vcard bad"><div class="fig-n">14</div><h3>Przeciw bazarowi (głosy „za” stanowiskiem)</h3>
    <ul class="vnames">
     <li class="grp">SOwU</li>
     <li><i class="c-sowu"></i>Cegiełka</li>
@@ -379,19 +396,6 @@ footer h2{color:#fff;font-size:clamp(28px,4vw,46px)}footer h2 span{color:var(--l
     <li><i class="c-ko"></i>Więckowska</li>
    </ul>
   </div>
-  <div class="vcard"><div class="fig-n" style="color:var(--forest)">7</div><h3>Za zachowaniem bazaru (głosy „przeciw”)</h3>
-   <ul class="vnames">
-    <li class="grp">PiS</li>
-    <li><i class="c-pis"></i>Dratkiewicz</li>
-    <li><i class="c-pis"></i>Grylak</li>
-    <li><i class="c-pis"></i>Mucha</li>
-    <li><i class="c-pis"></i>Puchalski</li>
-    <li><i class="c-pis"></i>Smereczyński</li>
-    <li class="grp">BiZU</li>
-    <li><i class="c-bizu"></i>Bąkowski</li>
-    <li><i class="c-bizu"></i>Sowińska</li>
-   </ul>
-  </div>
   <div class="vcard"><div class="fig-n" style="color:var(--mute)">2</div><h3>Nieobecni</h3>
    <ul class="vnames">
     <li class="grp">BiZU</li>
@@ -402,10 +406,10 @@ footer h2{color:#fff;font-size:clamp(28px,4vw,46px)}footer h2 span{color:var(--l
   </div>
  </div>
  <div class="podk" style="margin:34px auto 0;max-width:460px">
-  <svg viewBox="0 0 460 230" role="img" aria-label="Podkówka: rozkład klubów w Radzie Dzielnicy Ursus — KO 9, PiS 6, SOwU 5, BiZU 3 radnych" style="display:block;width:100%;max-width:460px;margin:0 auto"><circle cx="80.0" cy="200.0" r="13" fill="#e03131"/><circle cx="81.5" cy="178.7" r="13" fill="#e03131"/><circle cx="86.1" cy="157.7" r="13" fill="#e03131"/><circle cx="93.6" cy="137.7" r="13" fill="#e03131"/><circle cx="103.8" cy="118.9" r="13" fill="#e03131"/><circle cx="116.6" cy="101.8" r="13" fill="#e03131"/><circle cx="131.8" cy="86.6" r="13" fill="#e03131"/><circle cx="148.9" cy="73.8" r="13" fill="#e03131"/><circle cx="167.7" cy="63.6" r="13" fill="#e03131"/><circle cx="187.7" cy="56.1" r="13" fill="#2f6fd6"/><circle cx="208.7" cy="51.5" r="13" fill="#2f6fd6"/><circle cx="230.0" cy="50.0" r="13" fill="#2f6fd6"/><circle cx="251.3" cy="51.5" r="13" fill="#2f6fd6"/><circle cx="272.3" cy="56.1" r="13" fill="#2f6fd6"/><circle cx="292.3" cy="63.6" r="13" fill="#2f6fd6"/><circle cx="311.1" cy="73.8" r="13" fill="#f28c26"/><circle cx="328.2" cy="86.6" r="13" fill="#f28c26"/><circle cx="343.4" cy="101.8" r="13" fill="#f28c26"/><circle cx="356.2" cy="118.9" r="13" fill="#f28c26"/><circle cx="366.4" cy="137.7" r="13" fill="#f28c26"/><circle cx="373.9" cy="157.7" r="13" fill="#1f9d55"/><circle cx="378.5" cy="178.7" r="13" fill="#1f9d55"/><circle cx="380.0" cy="200.0" r="13" fill="#1f9d55"/><text x="230" y="172" text-anchor="middle" style="font:800 44px 'Inter Tight',Inter,sans-serif;fill:var(--ink)">23</text><text x="230" y="194" text-anchor="middle" style="font:600 15px Inter,sans-serif;fill:var(--mute)">radnych w radzie</text></svg>
+  <svg viewBox="0 0 460 230" role="img" aria-label="Podkówka: rozkład klubów w Radzie Dzielnicy Ursus — PiS 6, KO 9, SOwU 5, BiZU 3 radnych" style="display:block;width:100%;max-width:460px;margin:0 auto"><circle cx="80.0" cy="200.0" r="13" fill="#2f6fd6"/><circle cx="81.5" cy="178.7" r="13" fill="#2f6fd6"/><circle cx="86.1" cy="157.7" r="13" fill="#2f6fd6"/><circle cx="93.6" cy="137.7" r="13" fill="#2f6fd6"/><circle cx="103.8" cy="118.9" r="13" fill="#2f6fd6"/><circle cx="116.6" cy="101.8" r="13" fill="#2f6fd6"/><circle cx="131.8" cy="86.6" r="13" fill="#e03131"/><circle cx="148.9" cy="73.8" r="13" fill="#e03131"/><circle cx="167.7" cy="63.6" r="13" fill="#e03131"/><circle cx="187.7" cy="56.1" r="13" fill="#e03131"/><circle cx="208.7" cy="51.5" r="13" fill="#e03131"/><circle cx="230.0" cy="50.0" r="13" fill="#e03131"/><circle cx="251.3" cy="51.5" r="13" fill="#e03131"/><circle cx="272.3" cy="56.1" r="13" fill="#e03131"/><circle cx="292.3" cy="63.6" r="13" fill="#e03131"/><circle cx="311.1" cy="73.8" r="13" fill="#f28c26"/><circle cx="328.2" cy="86.6" r="13" fill="#f28c26"/><circle cx="343.4" cy="101.8" r="13" fill="#f28c26"/><circle cx="356.2" cy="118.9" r="13" fill="#f28c26"/><circle cx="366.4" cy="137.7" r="13" fill="#f28c26"/><circle cx="373.9" cy="157.7" r="13" fill="#1f9d55"/><circle cx="378.5" cy="178.7" r="13" fill="#1f9d55"/><circle cx="380.0" cy="200.0" r="13" fill="#1f9d55"/><text x="230" y="172" text-anchor="middle" style="font:800 44px 'Inter Tight',Inter,sans-serif;fill:var(--ink)">23</text><text x="230" y="194" text-anchor="middle" style="font:600 15px Inter,sans-serif;fill:var(--mute)">radnych w radzie</text></svg>
   <div class="keys" style="justify-content:center;margin-top:14px">
-   <span><i class="c-ko"></i>9 — KO</span>
    <span><i class="c-pis"></i>6 — PiS</span>
+   <span><i class="c-ko"></i>9 — KO</span>
    <span><i class="c-sowu"></i>5 — SOwU</span>
    <span><i class="c-bizu"></i>3 — BiZU</span>
   </div>
