@@ -211,7 +211,11 @@ details p{margin-bottom:16px}
 .src span{display:block;color:var(--mute);font-size:14px}
 /* cta */
 .cta{background:color-mix(in srgb,var(--amber) 13%,transparent);border-block:1px solid color-mix(in srgb,var(--amber) 35%,transparent)}
-.cta .box{background:var(--card);border:1px solid color-mix(in srgb,var(--amber) 45%,transparent);border-radius:24px;padding:clamp(28px,4vw,44px)}
+.cta .box{background:var(--card);border:1px solid color-mix(in srgb,var(--amber) 45%,transparent);border-radius:24px;padding:clamp(28px,4vw,44px);display:grid;grid-template-columns:150px minmax(0,1fr);gap:clamp(20px,3vw,36px);align-items:center}
+.cta .face{width:150px;border-radius:18px;border:1px solid color-mix(in srgb,var(--amber) 45%,transparent);box-shadow:0 20px 40px -30px #0b2a1f66}
+.cta .credit{font-size:13px;color:var(--mute);margin-top:16px}
+.cta .credit a{text-decoration-color:color-mix(in srgb,currentColor 30%,transparent)}
+@media(max-width:560px){.cta .box{grid-template-columns:minmax(0,1fr)}.cta .face{margin:0 auto;display:block}}
 .cta .mail{display:inline-flex;align-items:center;gap:10px;margin-top:20px;background:var(--forest);color:#fff;font:600 17px Inter,sans-serif;padding:14px 24px;border-radius:99px;text-decoration:none}
 .cta .mail:hover{background:var(--forest2)}
 .cta .mail svg{flex:none}
@@ -244,8 +248,8 @@ footer h2{color:#fff;font-size:clamp(28px,4vw,46px)}footer h2 span{color:var(--l
  <svg class="rings" viewBox="0 0 520 520" aria-hidden="true"><g fill="none" stroke="#c6f36b" stroke-width="1.5"><circle cx="260" cy="260" r="80"/><circle cx="260" cy="260" r="130"/><circle cx="260" cy="260" r="180"/><circle cx="260" cy="260" r="230"/></g></svg>
  <div class="wrap">
   <p class="kicker" style="color:#9fc2ad">Ursus · Nowo-Gierdziejewskiego · Bazarek</p>
-  <h1>Więcej zieleni <span>bez wycinki</span>, bez przenoszenia drogi i bez likwidacji bazaru</h1>
-  <p class="intro">Miasto chce przenieść ul. Gierdziejewskiego w głąb Eko Parku, a Bazarek Ursus przenieść na Traktorzystów. Pokazujemy, że tyle samo nowej zieleni da się uzyskać na dwóch niezabudowanych działkach przeznaczonych pod szkoły, bez ścinania drzew.</p>
+  <h1>Więcej zieleni <span>bez wycinki</span>, bez przenoszenia drogi i bez likwidacji&nbsp;bazaru</h1>
+  <p class="intro">Miasto chce przenieść ul. Gierdziejewskiego w głąb Eko Parku, a Bazarek Ursus przenieść na Traktorzystów. Pokazujemy, że tyle samo nowej zieleni da się uzyskać na dwóch niezabudowanych działkach przeznaczonych pod szkoły, bez ścinania&nbsp;drzew.</p>
   <div class="stats">
    <div class="stat"><b>200+</b><span>drzew do wycinki pod przeniesioną jezdnię</span></div>
    <div class="stat"><b><small>kilkadziesiąt</small><br>mln zł</b><span>szacowany koszt inwestycji</span></div>
@@ -256,8 +260,8 @@ footer h2{color:#fff;font-size:clamp(28px,4vw,46px)}footer h2 span{color:var(--l
 </header>
 
 <section class="band" id="mapa" style="padding-bottom:0"><div class="wrap">
- <p class="kicker">Przewiń, żeby zobaczyć kolejne warianty</p>
- <h2>Ta sama okolica, dwa pomysły</h2>
+ <p class="kicker">Przewiń, żeby zobaczyć kolejne&nbsp;warianty</p>
+ <h2>Ta sama okolica, dwa&nbsp;pomysły</h2>
  <div class="story">
   <div class="sticky">
    <div class="map" id="map" data-s="today">
@@ -309,28 +313,28 @@ footer h2{color:#fff;font-size:clamp(28px,4vw,46px)}footer h2 span{color:var(--l
   <div class="steps">
    <div class="step" data-s="today" id="s-today"><div class="card">
     <div class="tag"><i style="--c:var(--tree);background:var(--tree)"></i>Dziś</div>
-    <h3>Eko Park, bazar i ulica, która je rozdziela</h3>
-    <p>Eko Park ciągnie się od Czerwonej Drogi do Jagiełły, a między parkiem a ul. Gierdziejewskiego od ponad dwudziestu lat działa <b>Bazarek Ursus</b>. Zielone plamy to zadrzewienia i trawniki.</p>
+    <h3>Eko Park, bazar i ulica, która je&nbsp;rozdziela</h3>
+    <p>Eko Park ciągnie się od Czerwonej Drogi do Jagiełły, a między parkiem a ul. Gierdziejewskiego od ponad dwudziestu lat działa <b>Bazarek Ursus</b>. Zielone plamy to zadrzewienia i&nbsp;trawniki.</p>
    </div></div>
    <div class="step" data-s="office" id="s-office"><div class="card">
     <div class="tag"><i style="background:var(--vio)"></i>Plan urzędu</div>
-    <h3>Ulica przez park, bazar na Traktorzystów</h3>
-    <p>Gierdziejewskiego ma zostać przesunięta na zachód, przez obecny park, aż do Jagiełły. Na miejscu bazaru i starej jezdni ma powstać powiększony Eko Park. W planie urzędu zieleń w tym rejonie to razem <b>ok. 7,8 ha</b> w dwóch częściach.</p>
+    <h3>Ulica przez park, bazar na&nbsp;Traktorzystów</h3>
+    <p>Gierdziejewskiego ma zostać przesunięta na zachód, przez obecny park, aż do Jagiełły. Na miejscu bazaru i starej jezdni ma powstać powiększony Eko Park. W planie urzędu zieleń w tym rejonie to razem <b>ok. 7,8 ha</b> w dwóch&nbsp;częściach.</p>
    </div></div>
    <div class="step" data-s="loss" id="s-loss"><div class="card">
     <div class="tag"><i style="background:var(--red)"></i>Koszt</div>
-    <h3>Przeniesiona jezdnia to pas wycinki przez środek parku</h3>
-    <p>Większa część <b>zadrzewionego korytarza między Warszawską a Posagiem 7 Panien</b> zostanie wycięta pod przeniesienie Nowo-Gierdziejewskiego. To <b>ponad 200 drzew</b>, w tym duże, wieloletnie okazy. Park zostanie przecięty ulicą, a w najgorszym scenariuszu jego południowa część skurczy się do <b>4,2 ha</b> w trzech kawałkach. Nowe nasadzenia dadzą tyle cienia co dzisiejsze drzewa dopiero za kilkadziesiąt lat.</p>
+    <h3>Przeniesiona jezdnia to pas wycinki przez środek&nbsp;parku</h3>
+    <p>Większa część <b>zadrzewionego korytarza między Warszawską a Posagiem 7 Panien</b> zostanie wycięta pod przeniesienie Nowo-Gierdziejewskiego. To <b>ponad 200 drzew</b>, w tym duże, wieloletnie okazy. Park zostanie przecięty ulicą, a w najgorszym scenariuszu jego południowa część skurczy się do <b>4,2 ha</b> w trzech kawałkach. Nowe nasadzenia dadzą tyle cienia co dzisiejsze drzewa dopiero za kilkadziesiąt&nbsp;lat.</p>
    </div></div>
    <div class="step" data-s="ours" id="s-ours"><div class="card">
     <div class="tag"><i style="background:var(--red)"></i>Nasza propozycja</div>
-    <h3>Cały Eko Park plus dwa nowe parki</h3>
-    <p>Eko Park zostaje w całości, bez przenoszenia jezdni, a bazar zostaje na swoim miejscu. Nową zieleń dają dwie niezabudowane działki przeznaczone pod oświatę: część miejskiej działki przy <b>Posagu 7 Panien</b> (0,8 ha) i działka przy <b>Gierdziejewskiego/Balickiej</b> (0,9 ha). Ta druga należy do Ronsona, więc miasto musiałoby ją wykupić, ale i tak jest za ciasna na sensowną szkołę.</p>
+    <h3>Cały Eko Park plus dwa nowe&nbsp;parki</h3>
+    <p>Eko Park zostaje w całości, bez przenoszenia jezdni, a bazar zostaje na swoim miejscu. Nową zieleń dają dwie niezabudowane działki przeznaczone pod oświatę: część miejskiej działki przy <b>Posagu 7 Panien</b> (0,8 ha) i działka przy <b>Gierdziejewskiego/Balickiej</b> (0,9 ha). Ta druga należy do Ronsona, więc miasto musiałoby ją wykupić, ale i tak jest za ciasna na sensowną&nbsp;szkołę.</p>
    </div></div>
    <div class="step" data-s="both" id="s-both"><div class="card">
     <div class="tag"><i style="background:linear-gradient(90deg,var(--red) 50%,var(--vio) 50%)"></i>Porównanie</div>
-    <h3>Więcej zieleni, tyle samo nowej, zero wycinki</h3>
-    <p>Nasz wariant daje <b>ok. 8,2 ha</b> zieleni, a plan urzędu ok. 7,8 ha. Obie propozycje dodają około 1,6 ha nowych terenów zielonych, ale nasza nie wymaga przenoszenia drogi za dziesiątki milionów ani likwidacji bazaru. Wymaga za to wykupu jednej działki. Obrysy dopasowaliśmy do granic działek ewidencyjnych.</p>
+    <h3>Więcej zieleni, tyle samo nowej, zero&nbsp;wycinki</h3>
+    <p>Nasz wariant daje <b>ok. 8,2 ha</b> zieleni, a plan urzędu ok. 7,8 ha. Obie propozycje dodają około 1,6 ha nowych terenów zielonych, ale nasza nie wymaga przenoszenia drogi za dziesiątki milionów ani likwidacji bazaru. Wymaga za to wykupu jednej działki. Obrysy dopasowaliśmy do granic działek&nbsp;ewidencyjnych.</p>
    </div></div>
   </div>
  </div>
@@ -341,9 +345,9 @@ footer h2{color:#fff;font-size:clamp(28px,4vw,46px)}footer h2 span{color:var(--l
   <button type="button" id="playbtn" aria-label="Odtwórz nagranie z przelotu nad Eko Parkiem"><span><svg width="30" height="30" viewBox="0 0 22 22" aria-hidden="true"><path d="M6 3l13 8-13 8z" fill="#0b2a1f"/></svg></span><small>Eko Park Ursus · wrzesień 2026 · 2:05</small></button>
  </div>
  <div>
-  <p class="kicker">Z lotu ptaka · wrzesień 2026</p>
-  <h2>Korytarz drzew, który ma zniknąć</h2>
-  <p class="intro">Przelot nad tzw. rezerwą pod ul. Nowo-Gierdziejewskiego. Większa część zadrzewionego korytarza między Warszawską a Posagiem 7 Panien zostanie wycięta pod przeniesienie drogi.</p>
+  <p class="kicker">Z lotu ptaka · wrzesień&nbsp;2026</p>
+  <h2>Korytarz drzew, który ma&nbsp;zniknąć</h2>
+  <p class="intro">Przelot nad tzw. rezerwą pod ul. Nowo-Gierdziejewskiego. Większa część zadrzewionego korytarza między Warszawską a Posagiem 7 Panien zostanie wycięta pod przeniesienie&nbsp;drogi.</p>
   <ul class="flyfacts">
    <li><b>200+ drzew</b> do wycinki według dostępnych danych</li>
    <li><b>Pas przez środek parku</b> zamiast ciągłej zieleni</li>
@@ -354,22 +358,22 @@ footer h2{color:#fff;font-size:clamp(28px,4vw,46px)}footer h2 span{color:var(--l
 
 <section class="band" id="argumenty"><div class="wrap">
  <p class="kicker">Dlaczego mówimy „nie”</p>
- <h2>Siedem argumentów przeciw Nowo-Gierdziejewskiego</h2>
+ <h2>Siedem argumentów przeciw&nbsp;Nowo-Gierdziejewskiego</h2>
  <div class="bento">
-  <div class="tile w3 dark"><div class="fig-n">200+</div><h3>Park traci najcenniejsze drzewa</h3><p>Pod przeniesioną jezdnię ma pójść <b>ponad 200 drzew</b>, czyli większa część zadrzewionego korytarza między Warszawską a Posagiem 7 Panien. Na papierze park rośnie, ale duże drzewa, które dają cień i chłodzą okolicę, znikną i nie da się ich szybko zastąpić.</p></div>
-  <div class="tile w3"><div class="fig-n">760 <small>+ 440 poj./h</small></div><h3>Ruch pojedzie przez osiedle</h3><p>Analizy ruchu zakładają, że w 2030 r. Gierdziejewskiego obsłuży do <b>760 pojazdów na godzinę</b>, a kolejne <b>440</b> przejmie ul. Taylora. Taylora powstała jednak tylko w wersji tymczasowej: ma <b>ok. 5 metrów szerokości</b> i biegnie między blokami. Te setki aut na godzinę pojadą więc wąską uliczką przez środek osiedla. W 2024 r. na Gierdziejewskiego było 625 pojazdów na godzinę.</p></div>
-  <div class="tile"><div class="fig-n" style="color:var(--vio)">0</div><h3>Buspasów do metra</h3><p>Gierdziejewskiego ma być kluczowym dojazdem autobusów do stacji metra Karolin. Przeniesiona ulica ma mieć ten sam przekrój co dziś, więc autobusy będą stały w tej samej kolejce spod wiaduktu.</p></div>
-  <div class="tile"><div class="fig-n" style="color:var(--amber)">20+ <small>lat</small></div><h3>Bazar to część dzielnicy</h3><p>Dla wielu mieszkańców, zwłaszcza seniorów, to miejsce codziennych zakupów. Według dokumentacji przetargowej nowy plac przy Traktorzystów będzie miał <b>mniej pawilonów i nie będzie zadaszony</b>.</p></div>
-  <div class="tile"><div class="fig-n">1,44 <small>ha</small></div><h3>Za drogie jak na efekt</h3><p>Inwestycja kosztuje <b>kilkadziesiąt milionów złotych</b>. Prawdziwy przyrost parku to głównie bazar z parkingiem (1,44 ha). Samo przeniesienie jezdni daje tylko ok. 1500 m².</p></div>
-  <div class="tile w3"><div class="fig-n" style="color:var(--ink)">2014</div><h3>Plan sprzed dekady</h3><p>Bazar likwiduje się na podstawie <b>planu miejscowego z 2014 roku</b>. Od tego czasu w Ursusie powstały całe nowe osiedla, a potrzeby mieszkańców się zmieniły.</p></div>
-  <div class="tile w3"><div class="fig-n" style="color:var(--ink)">3000+</div><h3>Mieszkańcy już się wypowiedzieli</h3><p>Jesienią 2024 r. mieszkańcy protestowali za zachowaniem dużych drzew. Petycję za pozostawieniem bazaru podpisało <b>ponad 3000 osób</b> i trafiła ona do radnych miasta.</p></div>
+  <div class="tile w3 dark"><div class="fig-n">200+</div><h3>Park traci najcenniejsze&nbsp;drzewa</h3><p>Pod przeniesioną jezdnię ma pójść <b>ponad 200 drzew</b>, czyli większa część zadrzewionego korytarza między Warszawską a Posagiem 7 Panien. Na papierze park rośnie, ale duże drzewa, które dają cień i chłodzą okolicę, znikną i nie da się ich szybko&nbsp;zastąpić.</p></div>
+  <div class="tile w3"><div class="fig-n">760 <small>+ 440 poj./h</small></div><h3>Ruch pojedzie przez&nbsp;osiedle</h3><p>Analizy ruchu zakładają, że w 2030 r. Gierdziejewskiego obsłuży do <b>760 pojazdów na godzinę</b>, a kolejne <b>440</b> przejmie ul. Taylora. Taylora powstała jednak tylko w wersji tymczasowej: ma <b>ok. 5 metrów szerokości</b> i biegnie między blokami. Te setki aut na godzinę pojadą więc wąską uliczką przez środek osiedla. W 2024 r. na Gierdziejewskiego było 625 pojazdów na&nbsp;godzinę.</p></div>
+  <div class="tile"><div class="fig-n" style="color:var(--vio)">0</div><h3>Buspasów do&nbsp;metra</h3><p>Gierdziejewskiego ma być kluczowym dojazdem autobusów do stacji metra Karolin. Przeniesiona ulica ma mieć ten sam przekrój co dziś, więc autobusy będą stały w tej samej kolejce spod&nbsp;wiaduktu.</p></div>
+  <div class="tile"><div class="fig-n" style="color:var(--amber)">20+ <small>lat</small></div><h3>Bazar to część&nbsp;dzielnicy</h3><p>Dla wielu mieszkańców, zwłaszcza seniorów, to miejsce codziennych zakupów. Według dokumentacji przetargowej nowy plac przy Traktorzystów będzie miał <b>mniej pawilonów i nie będzie zadaszony</b>.</p></div>
+  <div class="tile"><div class="fig-n">1,44 <small>ha</small></div><h3>Za drogie jak na&nbsp;efekt</h3><p>Inwestycja kosztuje <b>kilkadziesiąt milionów złotych</b>. Prawdziwy przyrost parku to głównie bazar z parkingiem (1,44 ha). Samo przeniesienie jezdni daje tylko ok. 1500 m².</p></div>
+  <div class="tile w3"><div class="fig-n" style="color:var(--ink)">2014</div><h3>Plan sprzed&nbsp;dekady</h3><p>Bazar likwiduje się na podstawie <b>planu miejscowego z 2014 roku</b>. Od tego czasu w Ursusie powstały całe nowe osiedla, a potrzeby mieszkańców się&nbsp;zmieniły.</p></div>
+  <div class="tile w3"><div class="fig-n" style="color:var(--ink)">3000+</div><h3>Mieszkańcy już się&nbsp;wypowiedzieli</h3><p>Jesienią 2024 r. mieszkańcy protestowali za zachowaniem dużych drzew. Petycję za pozostawieniem bazaru podpisało <b>ponad 3000 osób</b> i trafiła ona do radnych&nbsp;miasta.</p></div>
  </div>
 </div></section>
 
 <section class="band" id="glosowanie"><div class="wrap">
- <p class="kicker">Sesja Rady Dzielnicy Ursus · 3 grudnia 2026</p>
- <h2>Kto głosował przeciw bazarowi?</h2>
- <p class="intro">3 grudnia 2026 r. Rada Dzielnicy Ursus przyjęła stanowisko w sprawie przeniesienia bazaru. Za stanowiskiem — czyli przeciw bazarowi w obecnym miejscu — zagłosowało <b>14 radnych</b>, przeciw (za zachowaniem bazaru) — <b>7 radnych</b>, nikt się nie wstrzymał, dwóch radnych było nieobecnych. Poniżej zapis z systemu eSesja z listą imienną.</p>
+ <p class="kicker">Sesja Rady Dzielnicy Ursus · 3 grudnia&nbsp;2026</p>
+ <h2>Kto głosował przeciw&nbsp;bazarowi?</h2>
+ <p class="intro">3 grudnia 2026 r. Rada Dzielnicy Ursus przyjęła stanowisko w sprawie przeniesienia bazaru. Za stanowiskiem — czyli przeciw bazarowi w obecnym miejscu — zagłosowało <b>14 radnych</b>, przeciw (za zachowaniem bazaru) — <b>7 radnych</b>, nikt się nie wstrzymał, dwóch radnych było nieobecnych. Poniżej zapis z systemu eSesja z listą&nbsp;imienną.</p>
  <div class="vgrid">
   <div class="vcard good"><div class="fig-n">7</div><h3>Za zachowaniem bazaru (głosy „przeciw”)</h3>
    <ul class="vnames">
@@ -430,22 +434,22 @@ footer h2{color:#fff;font-size:clamp(28px,4vw,46px)}footer h2 span{color:var(--l
  </div>
  <details style="margin-top:28px">
   <summary>Pełna treść stanowiska przyjętego przez radę</summary>
-  <p>Rada Dzielnicy Ursus m.st. Warszawy stoi na stanowisku, że budowa targowiska przy ul. Traktorzystów jest inwestycją celową i oczekiwaną, odpowiadającą na potrzeby dynamicznie rozwijającej się dzielnicy Ursus oraz jej mieszkańców.</p>
+  <p>Rada Dzielnicy Ursus m.st. Warszawy stoi na stanowisku, że budowa targowiska przy ul. Traktorzystów jest inwestycją celową i oczekiwaną, odpowiadającą na potrzeby dynamicznie rozwijającej się dzielnicy Ursus oraz jej&nbsp;mieszkańców.</p>
   <p><b>Uzasadnienie:</b></p>
-  <p>Rada Dzielnicy Ursus jako organ lokalnego samorządu działa na rzecz równomiernego rozwoju całej Dzielnicy, dlatego z niepokojem dostrzega próby zablokowania długofalowych działań zaplanowanych na rzecz poprawy bezpieczeństwa i standardu życia mieszkańców. Rada Dzielnicy potwierdza, że zmiana funkcji bazarku przy ul. Gierdziejewskiego na powiększony park, oraz budowa targowiska przy ul. Traktorzystów wraz z przebudową skrzyżowania ulic Traktorzystów/Al. Czerwca 1989r/ Świerszcza/ Szamoty, jest zasadna i potrzebna.</p>
-  <p>Ursus jest jedną z najdynamiczniej rozwijających się dzielnic Warszawy i w najbliższych latach liczba jego mieszkańców przekroczy 100 tysięcy osób. W związku z tym istnieje potrzeba zapewnienia odpowiedniej infrastruktury handlowej, odpowiadającej potrzebom stale rosnącej społeczności lokalnej. Radni uważają, że Ursus potrzebuje nowoczesnego, funkcjonalnego i dobrze zorganizowanego targowiska, pełniącego również funkcje społeczno-kulturalne.</p>
-  <p>Planowana inwestycja będzie służyć wszystkim mieszkańcom dzielnicy, w szczególności mieszkańcom południowej części Ursusa oraz największego w niedalekiej przyszłości osiedla Szamoty. Warto podkreślić, że teren przeznaczony pod realizację nowego targowiska jest około dwukrotnie większy od powierzchni obecnego bazarku przy ul. Gierdziejewskiego. W ramach inwestycji przewidziano budowę pawilonów handlowych oraz zadaszonych miejsc do prowadzenia handlu i odpowiednich do dużego ruchu pomieszczeń sanitarnych. Powstaną również legalne miejsca parkingowe przeznaczone zarówno dla sprzedających, jak i klientów. Obiekt będzie mógł pełnić także funkcje społeczne, stanowiąc przestrzeń do organizacji wydarzeń i przedsięwzięć skierowanych do mieszkańców dzielnicy, np. targów śniadaniowych, wyprzedaży garażowych czy wydarzeń o charakterze kulturalnym.</p>
-  <p>Rada Dzielnicy stwierdza również konieczność przebudowy skrzyżowania ul. Traktorzystów z Al. Czerwca 1976 nie tylko na potrzeby zwiększonego ruchu w sobotnie dni handlu, ale również dla poprawy przepustowości w pozostałe dni. Rada Dzielnicy stoi na stanowisku, że realizacja targowiska musi być ściśle skoordynowana z przebudową tego skrzyżowania. Zrezygnowanie z budowy nowego targowiska spowoduje, że Dzielnica straci wpływ na decyzję o terminie przebudowy skrzyżowania Traktorzystów/Al. Czerwca 1989r, jako że zarządzanie tymi ulicami powiatowymi należy do ZDM.</p>
-  <p>Wart przypomnienia jest fakt, że w dniu 3 lipca 2014 r. Rada m.st. Warszawy uchwaliła miejscowy plan zagospodarowania przestrzennego terenów poprzemysłowych w rejonie ul. Orłów Piastowskich – część I. Zgodnie z ustaleniami planu teren obecnego bazaru przy ul. Gierdziejewskiego przeznaczony jest docelowo pod funkcję zieleni urządzonej o charakterze parkowym. Na etapie sporządzania planu jego projekt został pozytywnie zaopiniowany przez Radę Dzielnicy bez głosów przeciwnych. Powiększony park będzie największym parkiem w naszej dzielnicy umożliwiającym wypoczynek i rekreację wszystkich mieszkańców, szczególnie z najbliższych osiedli. Należy zauważyć, że Ursus jest dzielnicą o stosunkowo niewielkiej ilości terenów zielonych przypadających na jednego mieszkańca i dotychczasowe działania Radnych od wielu lat prowadziły do rezerwowania w planach miejscowych oraz wspierania powstawania nowych miejsc rekreacji i wypoczynku.</p>
-  <p>Obecnie Rada Dzielnicy Ursus z niepokojem odnotowuje próby politycznego wykorzystania zaniepokojenia mieszkańców związanego z projektowanymi zmianami. Próby zatrzymania realizowanych od kilku lat projektów powiększenia parku czy budowy nowego targowiska wraz z przebudową skrzyżowania, prowadzące do pogorszenia bezpieczeństwa drogowego czy braku poprawy komfortu życia i wypoczynku, muszą spotkać się ze zdecydowanym sprzeciwem Rady Dzielnicy.</p>
-  <p>Jednocześnie Rada Dzielnicy Ursus zwraca uwagę, że zaplanowane działania muszą być wprowadzane stopniowo, etapami, przy transparentnym informowaniu mieszkańców i interesariuszy zmian. Rada Dzielnicy stoi na stanowisku, że warunkiem społecznej akceptacji wdrażanych projektów jest szeroko dostępna pełna wiedza o kolejnych etapach realizowanych zadań.</p>
+  <p>Rada Dzielnicy Ursus jako organ lokalnego samorządu działa na rzecz równomiernego rozwoju całej Dzielnicy, dlatego z niepokojem dostrzega próby zablokowania długofalowych działań zaplanowanych na rzecz poprawy bezpieczeństwa i standardu życia mieszkańców. Rada Dzielnicy potwierdza, że zmiana funkcji bazarku przy ul. Gierdziejewskiego na powiększony park, oraz budowa targowiska przy ul. Traktorzystów wraz z przebudową skrzyżowania ulic Traktorzystów/Al. Czerwca 1989r/ Świerszcza/ Szamoty, jest zasadna i&nbsp;potrzebna.</p>
+  <p>Ursus jest jedną z najdynamiczniej rozwijających się dzielnic Warszawy i w najbliższych latach liczba jego mieszkańców przekroczy 100 tysięcy osób. W związku z tym istnieje potrzeba zapewnienia odpowiedniej infrastruktury handlowej, odpowiadającej potrzebom stale rosnącej społeczności lokalnej. Radni uważają, że Ursus potrzebuje nowoczesnego, funkcjonalnego i dobrze zorganizowanego targowiska, pełniącego również funkcje&nbsp;społeczno-kulturalne.</p>
+  <p>Planowana inwestycja będzie służyć wszystkim mieszkańcom dzielnicy, w szczególności mieszkańcom południowej części Ursusa oraz największego w niedalekiej przyszłości osiedla Szamoty. Warto podkreślić, że teren przeznaczony pod realizację nowego targowiska jest około dwukrotnie większy od powierzchni obecnego bazarku przy ul. Gierdziejewskiego. W ramach inwestycji przewidziano budowę pawilonów handlowych oraz zadaszonych miejsc do prowadzenia handlu i odpowiednich do dużego ruchu pomieszczeń sanitarnych. Powstaną również legalne miejsca parkingowe przeznaczone zarówno dla sprzedających, jak i klientów. Obiekt będzie mógł pełnić także funkcje społeczne, stanowiąc przestrzeń do organizacji wydarzeń i przedsięwzięć skierowanych do mieszkańców dzielnicy, np. targów śniadaniowych, wyprzedaży garażowych czy wydarzeń o charakterze&nbsp;kulturalnym.</p>
+  <p>Rada Dzielnicy stwierdza również konieczność przebudowy skrzyżowania ul. Traktorzystów z Al. Czerwca 1976 nie tylko na potrzeby zwiększonego ruchu w sobotnie dni handlu, ale również dla poprawy przepustowości w pozostałe dni. Rada Dzielnicy stoi na stanowisku, że realizacja targowiska musi być ściśle skoordynowana z przebudową tego skrzyżowania. Zrezygnowanie z budowy nowego targowiska spowoduje, że Dzielnica straci wpływ na decyzję o terminie przebudowy skrzyżowania Traktorzystów/Al. Czerwca 1989r, jako że zarządzanie tymi ulicami powiatowymi należy do&nbsp;ZDM.</p>
+  <p>Wart przypomnienia jest fakt, że w dniu 3 lipca 2014 r. Rada m.st. Warszawy uchwaliła miejscowy plan zagospodarowania przestrzennego terenów poprzemysłowych w rejonie ul. Orłów Piastowskich – część I. Zgodnie z ustaleniami planu teren obecnego bazaru przy ul. Gierdziejewskiego przeznaczony jest docelowo pod funkcję zieleni urządzonej o charakterze parkowym. Na etapie sporządzania planu jego projekt został pozytywnie zaopiniowany przez Radę Dzielnicy bez głosów przeciwnych. Powiększony park będzie największym parkiem w naszej dzielnicy umożliwiającym wypoczynek i rekreację wszystkich mieszkańców, szczególnie z najbliższych osiedli. Należy zauważyć, że Ursus jest dzielnicą o stosunkowo niewielkiej ilości terenów zielonych przypadających na jednego mieszkańca i dotychczasowe działania Radnych od wielu lat prowadziły do rezerwowania w planach miejscowych oraz wspierania powstawania nowych miejsc rekreacji i&nbsp;wypoczynku.</p>
+  <p>Obecnie Rada Dzielnicy Ursus z niepokojem odnotowuje próby politycznego wykorzystania zaniepokojenia mieszkańców związanego z projektowanymi zmianami. Próby zatrzymania realizowanych od kilku lat projektów powiększenia parku czy budowy nowego targowiska wraz z przebudową skrzyżowania, prowadzące do pogorszenia bezpieczeństwa drogowego czy braku poprawy komfortu życia i wypoczynku, muszą spotkać się ze zdecydowanym sprzeciwem Rady&nbsp;Dzielnicy.</p>
+  <p>Jednocześnie Rada Dzielnicy Ursus zwraca uwagę, że zaplanowane działania muszą być wprowadzane stopniowo, etapami, przy transparentnym informowaniu mieszkańców i interesariuszy zmian. Rada Dzielnicy stoi na stanowisku, że warunkiem społecznej akceptacji wdrażanych projektów jest szeroko dostępna pełna wiedza o kolejnych etapach realizowanych&nbsp;zadań.</p>
  </details>
 </div></section>
 
 <section class="band prop" id="propozycja"><div class="wrap pgrid">
  <div>
-  <p class="kicker">Co zamiast</p>
-  <h2>Kilka parków blisko domu zamiast jednego za wszelką cenę</h2>
+  <p class="kicker">Co&nbsp;zamiast</p>
+  <h2>Kilka parków blisko domu zamiast jednego za wszelką&nbsp;cenę</h2>
   <ol class="list">
    <li><div><b>Eko Park zostaje w całości</b><span>Bez przenoszenia jezdni, z obecnymi drzewami, jako jeden ciągły teren od Czerwonej Drogi do Jagiełły.</span></div></li>
    <li><div><b>Park przy Posagu 7 Panien</b><span>Część działki oświatowej, na której planowana jest kolejna podstawówka, staje się parkiem dla Szamot i okolic Giserskiej.</span></div></li>
@@ -455,7 +459,7 @@ footer h2{color:#fff;font-size:clamp(28px,4vw,46px)}footer h2 span{color:var(--l
   </ol>
  </div>
  <div>
-  <h3>Bilans zieleni</h3>
+  <h3>Bilans&nbsp;zieleni</h3>
   <div class="bars">
    <div class="bar r"><div class="lab"><span>Nasza propozycja</span><span>≈ 8,2 ha</span></div><div class="track"><div style="width:80.0%"></div><div class="ex" style="width:20.0%"></div></div></div>
    <div class="bar p"><div class="lab"><span>Plan urzędu</span><span>≈ 7,8 ha</span></div><div class="track"><div style="width:75.2%"></div><div class="ex" style="width:19.6%"></div></div></div>
@@ -474,18 +478,18 @@ footer h2{color:#fff;font-size:clamp(28px,4vw,46px)}footer h2 span{color:var(--l
     <tr><td>Bazar</td><td class="n r">zostaje</td><td class="n p">przenosiny</td></tr>
    </tbody>
   </table>
-  <p class="note" style="margin-top:10px">* Działka należy do Ronsona i wymagałaby wykupu przez miasto.</p>
+  <p class="note" style="margin-top:10px">* Działka należy do Ronsona i wymagałaby wykupu przez&nbsp;miasto.</p>
   <details><summary>Jak liczyliśmy powierzchnie</summary>
-   <p>Obrysy obu wariantów dopasowaliśmy do granic działek ewidencyjnych z usługi ULDK (GUGiK). Działki leżące w większości w zaznaczonym obszarze wliczyliśmy w całości. Działki tylko częściowo objęte propozycją przycięliśmy wzdłuż wyprostowanej linii zaznaczenia, teren bazaru zawsze wyłączaliśmy z naszego wariantu, a z obu wariantów odjęliśmy jezdnie ulic, które zostają (Warszawska, Czerwona Droga, Jagiełły). W wariancie urzędu stara Gierdziejewskiego jest liczona jako park, zgodnie z założeniem planu, choć według radnego dzielnicy nie da się jej usunąć w całości. Park przy ul. Wolności liczymy tak samo w obu wariantach.</p>
-   <p>Wyniki są przybliżone (ok. ±5%) i nie zastępują pomiaru geodezyjnego. Przyrost zieleni w planie urzędu (ok. 1,6 ha, z ok. 5 do 6,6 ha w południowej części Eko Parku) podajemy według danych radnego dzielnicy.</p>
+   <p>Obrysy obu wariantów dopasowaliśmy do granic działek ewidencyjnych z usługi ULDK (GUGiK). Działki leżące w większości w zaznaczonym obszarze wliczyliśmy w całości. Działki tylko częściowo objęte propozycją przycięliśmy wzdłuż wyprostowanej linii zaznaczenia, teren bazaru zawsze wyłączaliśmy z naszego wariantu, a z obu wariantów odjęliśmy jezdnie ulic, które zostają (Warszawska, Czerwona Droga, Jagiełły). W wariancie urzędu stara Gierdziejewskiego jest liczona jako park, zgodnie z założeniem planu, choć według radnego dzielnicy nie da się jej usunąć w całości. Park przy ul. Wolności liczymy tak samo w obu&nbsp;wariantach.</p>
+   <p>Wyniki są przybliżone (ok. ±5%) i nie zastępują pomiaru geodezyjnego. Przyrost zieleni w planie urzędu (ok. 1,6 ha, z ok. 5 do 6,6 ha w południowej części Eko Parku) podajemy według danych radnego&nbsp;dzielnicy.</p>
   </details>
  </div>
 </div></section>
 
 <section class="band" id="wizualizacje"><div class="wrap">
- <p class="kicker">Bazar zostaje, ale lepiej urządzony</p>
- <h2>Lepiej wykorzystać przestrzeń, która już jest</h2>
- <p class="intro">Wokół bazaru nie trzeba przenosić drogi. Wystarczy uporządkować to, co jest: parkingi, chodniki, ścieżki rowerowe i pasy zieleni wzdłuż Gierdziejewskiego i Warszawskiej.</p>
+ <p class="kicker">Bazar zostaje, ale lepiej&nbsp;urządzony</p>
+ <h2>Lepiej wykorzystać przestrzeń, która już&nbsp;jest</h2>
+ <p class="intro">Wokół bazaru nie trzeba przenosić drogi. Wystarczy uporządkować to, co jest: parkingi, chodniki, ścieżki rowerowe i pasy zieleni wzdłuż Gierdziejewskiego i&nbsp;Warszawskiej.</p>
  <div class="viz">
   <figure>
    <div class="ph"><img src="img/gierdziejewskiego.webp" alt="Wizualizacja: ul. Gierdziejewskiego przy bazarze z uporządkowanymi miejscami postojowymi po obu stronach jezdni, drogą rowerową i szerokim chodnikiem" loading="lazy" width="1376" height="768"><span class="badge">Wizualizacja przykładowa</span></div>
@@ -500,8 +504,8 @@ footer h2{color:#fff;font-size:clamp(28px,4vw,46px)}footer h2 span{color:var(--l
 </div></section>
 
 <section class="band prop"><div class="wrap">
- <p class="kicker">Oś czasu</p>
- <h2>Jak do tego doszło i co dalej</h2>
+ <p class="kicker">Oś&nbsp;czasu</p>
+ <h2>Jak do tego doszło i co&nbsp;dalej</h2>
  <ol class="tl">
   <li><b>2014</b>Plan miejscowy przewiduje przesunięcie ulicy i park w miejscu bazaru.</li>
   <li><b>Jesień 2024</b>Protest mieszkańców za większym parkiem z dużymi drzewami.</li>
@@ -516,11 +520,11 @@ footer h2{color:#fff;font-size:clamp(28px,4vw,46px)}footer h2 span{color:var(--l
 
 <section class="band" id="zrodla"><div class="wrap media">
  <div>
-  <p class="kicker">W mediach</p>
+  <p class="kicker">W&nbsp;mediach</p>
   <a class="tvp" href="https://warszawa.tvp.pl/96064648/wielki-park-zamiast-popularnego-bazaru-w-ursusie-mieszkancy-dzielnicy-ostro-protestuja" target="_blank" rel="noopener">
    <span class="play"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M6 3l13 8-13 8z" fill="#0b2a1f"/></svg></span>
    <small>TVP3 Warszawa · materiał wideo</small>
-   <h3>Wielki park zamiast popularnego bazaru w Ursusie. Mieszkańcy ostro protestują</h3>
+   <h3>Wielki park zamiast popularnego bazaru w Ursusie. Mieszkańcy ostro&nbsp;protestują</h3>
   </a>
  </div>
  <div>
@@ -538,16 +542,20 @@ footer h2{color:#fff;font-size:clamp(28px,4vw,46px)}footer h2 span{color:var(--l
 
 <section class="band cta" id="co-jeszcze"><div class="wrap">
  <div class="box">
-  <p class="kicker">Co dalej z petycją</p>
-  <h2>Co jeszcze można zrobić?</h2>
-  <p class="intro" style="max-width:none;margin-top:14px">Petycja jest obecnie rozpatrywana przez Prezydenta m.st. Warszawy p. Rafała Trzaskowskiego. Jeżeli zależy Ci na zachowaniu bazaru w obecnym miejscu, napisz do niego wiadomość pod adres:</p>
+  <img class="face" src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Rafa%C5%82_Trzaskowski_2024_%28cropped%29.jpg/480px-Rafa%C5%82_Trzaskowski_2024_%28cropped%29.jpg" alt="Rafał Trzaskowski, Prezydent m.st. Warszawy" width="150" height="200" loading="lazy">
+  <div>
+  <p class="kicker">Dalsze&nbsp;kroki</p>
+  <h2>Co jeszcze można&nbsp;zrobić?</h2>
+  <p class="intro" style="max-width:none;margin-top:14px">Petycja jest obecnie rozpatrywana przez Prezydenta m.st. Warszawy p. Rafała Trzaskowskiego. Jeżeli zależy Ci na zachowaniu bazaru w obecnym miejscu, napisz do niego wiadomość pod&nbsp;adres:</p>
   <a class="mail" href="mailto:Sekretariat.GP@um.warszawa.pl">   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3" stroke="#c6f36b" stroke-width="2"/><path d="M4 7.5l8 6 8-6" stroke="#c6f36b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>   Sekretariat.GP@um.warszawa.pl</a>
+  <p class="credit">Zdjęcie: <a href="https://commons.wikimedia.org/wiki/File:Rafa%C5%82_Trzaskowski_2024_(cropped).jpg" target="_blank" rel="noopener">European People&#39;s Party</a>, <a href="https://creativecommons.org/licenses/by/2.0" target="_blank" rel="noopener">CC&nbsp;BY&nbsp;2.0</a> (Wikimedia Commons)</p>
+  </div>
  </div>
 </div></section>
 
 <footer><div class="wrap">
  <h2>Bazar zostaje. <span>Drzewa zostają.</span></h2>
- <p style="margin-top:18px;max-width:70ch">Stronę przygotowali mieszkańcy Ursusa. Liczby pochodzą z cytowanych źródeł, a powierzchnie z własnych pomiarów na mapie działek. Jeśli znajdziesz błąd, daj nam znać.</p>
+ <p style="margin-top:18px;max-width:70ch">Stronę przygotowali mieszkańcy Ursusa. Liczby pochodzą z cytowanych źródeł, a powierzchnie z własnych pomiarów na mapie działek. Jeśli znajdziesz błąd, daj nam&nbsp;znać.</p>
 </div></footer>
 
 <script>
