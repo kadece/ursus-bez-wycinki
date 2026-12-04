@@ -142,6 +142,9 @@ nav a{text-decoration:none;font-size:15px;font-weight:500;padding:10px 0}nav a:h
 .vnames li b{color:var(--ink);font-weight:600}
 .vnames.no li b{color:var(--red)}
 .vnames li i{flex:none;width:11px;height:11px;border-radius:50%}
+.vnames li.grp{font:700 13px "Inter Tight",Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);padding:16px 0 6px}
+.vcard.dark .vnames li.grp{color:#9fc2ad}
+.vnames li.grp:first-child{padding-top:0;border-top:0}
 .c-sowu{background:#f28c26}.c-bizu{background:#1f9d55}.c-pis{background:#2f6fd6}.c-ko{background:#e03131}
 /* proposal */
 .prop{background:var(--card);border-block:1px solid var(--line)}
@@ -355,37 +358,43 @@ footer h2{color:#fff;font-size:clamp(28px,4vw,46px)}footer h2 span{color:var(--l
  <div class="vgrid">
   <div class="vcard dark"><div class="fig-n">14</div><h3>Przeciw bazarowi (głosy „za” stanowiskiem)</h3>
    <ul class="vnames">
-    <li><i class="c-sowu"></i>Cegiełka (SOwU)</li>
-    <li><i class="c-sowu"></i>Chmielewski (SOwU)</li>
-    <li><i class="c-sowu"></i>Dilis (SOwU)</li>
-    <li><i class="c-ko"></i>Faliszewski (KO)</li>
-    <li><i class="c-sowu"></i>Kraśniewicz (SOwU)</li>
-    <li><i class="c-sowu"></i>Krzemień (SOwU)</li>
-    <li><i class="c-ko"></i>Kurzyńska (KO)</li>
-    <li><i class="c-ko"></i>Łączykowska (KO)</li>
-    <li><i class="c-ko"></i>Markowski (KO)</li>
-    <li><i class="c-ko"></i>Niżewska (KO)</li>
-    <li><i class="c-ko"></i>Pastor (KO)</li>
-    <li><i class="c-ko"></i>Pełka (KO)</li>
-    <li><i class="c-ko"></i>Tokarska (KO)</li>
-    <li><i class="c-ko"></i>Więckowska (KO)</li>
+    <li class="grp">SOwU</li>
+    <li><i class="c-sowu"></i>Cegiełka</li>
+    <li><i class="c-sowu"></i>Chmielewski</li>
+    <li><i class="c-sowu"></i>Dilis</li>
+    <li><i class="c-sowu"></i>Kraśniewicz</li>
+    <li><i class="c-sowu"></i>Krzemień</li>
+    <li class="grp">KO</li>
+    <li><i class="c-ko"></i>Faliszewski</li>
+    <li><i class="c-ko"></i>Kurzyńska</li>
+    <li><i class="c-ko"></i>Łączykowska</li>
+    <li><i class="c-ko"></i>Markowski</li>
+    <li><i class="c-ko"></i>Niżewska</li>
+    <li><i class="c-ko"></i>Pastor</li>
+    <li><i class="c-ko"></i>Pełka</li>
+    <li><i class="c-ko"></i>Tokarska</li>
+    <li><i class="c-ko"></i>Więckowska</li>
    </ul>
   </div>
   <div class="vcard"><div class="fig-n" style="color:var(--forest)">7</div><h3>Za zachowaniem bazaru (głosy „przeciw”)</h3>
    <ul class="vnames">
-    <li><i class="c-bizu"></i><b>Bąkowski</b> (BiZU)</li>
-    <li><i class="c-pis"></i><b>Dratkiewicz</b> (PiS)</li>
-    <li><i class="c-pis"></i><b>Grylak</b> (PiS)</li>
-    <li><i class="c-pis"></i><b>Mucha</b> (PiS)</li>
-    <li><i class="c-pis"></i><b>Puchalski</b> (PiS)</li>
-    <li><i class="c-pis"></i><b>Smereczyński</b> (PiS)</li>
-    <li><i class="c-bizu"></i><b>Sowińska</b> (BiZU)</li>
+    <li class="grp">PiS</li>
+    <li><i class="c-pis"></i>Dratkiewicz</li>
+    <li><i class="c-pis"></i>Grylak</li>
+    <li><i class="c-pis"></i>Mucha</li>
+    <li><i class="c-pis"></i>Puchalski</li>
+    <li><i class="c-pis"></i>Smereczyński</li>
+    <li class="grp">BiZU</li>
+    <li><i class="c-bizu"></i>Bąkowski</li>
+    <li><i class="c-bizu"></i>Sowińska</li>
    </ul>
   </div>
   <div class="vcard"><div class="fig-n" style="color:var(--mute)">2</div><h3>Nieobecni</h3>
    <ul class="vnames">
-    <li><i class="c-bizu"></i>Daukszewicz (BiZU)</li>
-    <li><i class="c-pis"></i>Nejman (PiS)</li>
+    <li class="grp">BiZU</li>
+    <li><i class="c-bizu"></i>Daukszewicz</li>
+    <li class="grp">PiS</li>
+    <li><i class="c-pis"></i>Nejman</li>
    </ul>
   </div>
  </div>
