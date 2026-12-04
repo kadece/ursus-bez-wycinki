@@ -129,20 +129,20 @@ nav a{text-decoration:none;font-size:15px;font-weight:500;padding:10px 0}nav a:h
 .tile p{color:var(--mute);font-size:16px;margin:0}.tile p b{color:inherit;font-weight:600}
 .tile:not(.dark) p b{color:var(--ink)}
 /* vote */
-.vgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:36px}
+.vgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:36px}
 .vcard{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:24px 26px}
 .vcard.dark{background:var(--forest);color:#e6f0e9;border-color:transparent}
 .vcard .fig-n{margin-bottom:10px}
 .vcard h3{font-size:16px;color:var(--mute);margin-bottom:12px}
 .vcard.dark h3{color:#a9c3b4}
-.vcard p{color:var(--mute);font-size:15px}
 .vcard.dark .fig-n{color:var(--lime)}
 .vnames{list-style:none;margin:0;padding:0;font-size:16px}
-.vnames li{padding:10px 0;border-top:1px solid var(--line);color:var(--mute)}
+.vnames li{display:flex;align-items:center;gap:10px;padding:10px 0;border-top:1px solid var(--line);color:var(--mute)}
 .vnames li:first-child{border-top:0}
 .vnames li b{color:var(--ink);font-weight:600}
 .vnames.no li b{color:var(--red)}
-.vempty{padding:10px 0 0;color:var(--mute);font-size:15px}
+.vnames li i{flex:none;width:11px;height:11px;border-radius:50%}
+.c-sowu{background:#f28c26}.c-bizu{background:#1f9d55}.c-pis{background:#2f6fd6}.c-ko{background:#e03131}
 /* proposal */
 .prop{background:var(--card);border-block:1px solid var(--line)}
 .pgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,80px);align-items:start}
@@ -199,7 +199,7 @@ details p{margin-bottom:16px}
 .src span{display:block;color:var(--mute);font-size:14px}
 footer{background:var(--forest);color:#a9c3b4;font-size:15px;padding:56px 0}
 footer h2{color:#fff;font-size:clamp(28px,4vw,46px)}footer h2 span{color:var(--lime)}
-@media(max-width:1000px){.bento{grid-template-columns:repeat(2,minmax(0,1fr))}.tile,.tile.w3{grid-column:span 1}.pgrid,.media{grid-template-columns:minmax(0,1fr)}.tl{grid-template-columns:repeat(2,minmax(0,1fr))}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.vgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:1000px){.bento{grid-template-columns:repeat(2,minmax(0,1fr))}.tile,.tile.w3{grid-column:span 1}.pgrid,.media{grid-template-columns:minmax(0,1fr)}.tl{grid-template-columns:repeat(2,minmax(0,1fr))}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.vgrid{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:860px){
  .story{display:block}
  .sticky{top:56px;height:54vh;z-index:2;margin:0 calc(-1*max(5vw,18px))}
@@ -349,47 +349,64 @@ footer h2{color:#fff;font-size:clamp(28px,4vw,46px)}footer h2 span{color:var(--l
 </div></section>
 
 <section class="band" id="glosowanie"><div class="wrap">
- <p class="kicker">Wynik głosowania w Radzie Dzielnicy Ursus</p>
+ <p class="kicker">Sesja Rady Dzielnicy Ursus · 3 grudnia 2026</p>
  <h2>Kto głosował przeciw bazarowi?</h2>
- <p class="intro">Podczas sesji Rady Dzielnicy Ursus radni głosowali w sprawie bazaru. Wynik: <b>14 głosów za, 7 przeciw, 0 wstrzymujących się, 2 nieobecnych</b>. Poniżej zapis z systemu eSesja z listą imienną — oto radni, którzy zagłosowali przeciw bazarowi.</p>
+ <p class="intro">3 grudnia 2026 r. Rada Dzielnicy Ursus przyjęła stanowisko w sprawie przeniesienia bazaru. Za stanowiskiem — czyli przeciw bazarowi w obecnym miejscu — zagłosowało <b>14 radnych</b>, przeciw (za zachowaniem bazaru) — <b>7 radnych</b>, nikt się nie wstrzymał, dwóch radnych było nieobecnych. Poniżej zapis z systemu eSesja z listą imienną.</p>
  <div class="vgrid">
-  <div class="vcard dark"><div class="fig-n">7<small> / 14</small></div><h3>Głosy przeciw bazarowi</h3>
-   <ul class="vnames no">
-    <li><b>BĄKOWSKI Karol</b></li>
-    <li><b>DRATKIEWICZ Stanisław</b></li>
-    <li><b>GRYLAK Dariusz</b></li>
-    <li><b>MUCHA Marek</b></li>
-    <li><b>PUCHALSKI Grzegorz</b></li>
-    <li><b>SMERCZYŃSKI Paweł</b></li>
-    <li><b>SOWIŃSKA Karolina</b></li>
-   </ul>
-  </div>
-  <div class="vcard"><div class="fig-n" style="color:var(--forest)">14</div><h3>Głosy „za”</h3>
+  <div class="vcard dark"><div class="fig-n">14</div><h3>Przeciw bazarowi (głosy „za” stanowiskiem)</h3>
    <ul class="vnames">
-    <li>CEGIELKA Krzysztof</li>
-    <li>CHMIELEWSKI Adam</li>
-    <li>DILIS Paweł</li>
-    <li>FALISZEWSKI Robert</li>
-    <li>KRAŚNIEWICZ Dariusz</li>
-    <li>KRZEMIEŃ Wiesław</li>
-    <li>KURZYŃSKA Magdalena</li>
-    <li>ŁĄCZYKOWSKA Magdalena</li>
-    <li>MARKOWSKI Kazimierz</li>
-    <li>NIŻEWSKA Kinga</li>
-    <li>PASTOR Dariusz</li>
-    <li>PEŁKA Piotr</li>
-    <li>TOKARSKA Joanna</li>
-    <li>WIĘCKOWSKA Aleksandra</li>
+    <li><i class="c-sowu"></i>Cegiełka (SOwU)</li>
+    <li><i class="c-sowu"></i>Chmielewski (SOwU)</li>
+    <li><i class="c-sowu"></i>Dilis (SOwU)</li>
+    <li><i class="c-ko"></i>Faliszewski (KO)</li>
+    <li><i class="c-sowu"></i>Kraśniewicz (SOwU)</li>
+    <li><i class="c-sowu"></i>Krzemień (SOwU)</li>
+    <li><i class="c-ko"></i>Kurzyńska (KO)</li>
+    <li><i class="c-ko"></i>Łączykowska (KO)</li>
+    <li><i class="c-ko"></i>Markowski (KO)</li>
+    <li><i class="c-ko"></i>Niżewska (KO)</li>
+    <li><i class="c-ko"></i>Pastor (KO)</li>
+    <li><i class="c-ko"></i>Pełka (KO)</li>
+    <li><i class="c-ko"></i>Tokarska (KO)</li>
+    <li><i class="c-ko"></i>Więckowska (KO)</li>
    </ul>
   </div>
-  <div class="vcard"><div class="fig-n" style="color:var(--mute)">0</div><h3>Wstrzymało się</h3><p class="vempty">Żaden z radnych nie wstrzymał się od głosu.</p></div>
+  <div class="vcard"><div class="fig-n" style="color:var(--forest)">7</div><h3>Za zachowaniem bazaru (głosy „przeciw”)</h3>
+   <ul class="vnames">
+    <li><i class="c-bizu"></i><b>Bąkowski</b> (BiZU)</li>
+    <li><i class="c-pis"></i><b>Dratkiewicz</b> (PiS)</li>
+    <li><i class="c-pis"></i><b>Grylak</b> (PiS)</li>
+    <li><i class="c-pis"></i><b>Mucha</b> (PiS)</li>
+    <li><i class="c-pis"></i><b>Puchalski</b> (PiS)</li>
+    <li><i class="c-pis"></i><b>Smereczyński</b> (PiS)</li>
+    <li><i class="c-bizu"></i><b>Sowińska</b> (BiZU)</li>
+   </ul>
+  </div>
   <div class="vcard"><div class="fig-n" style="color:var(--mute)">2</div><h3>Nieobecni</h3>
    <ul class="vnames">
-    <li>DAUKSZEWICZ Krzysztof</li>
-    <li>NEJMAN Łukasz</li>
+    <li><i class="c-bizu"></i>Daukszewicz (BiZU)</li>
+    <li><i class="c-pis"></i>Nejman (PiS)</li>
    </ul>
   </div>
  </div>
+ <div class="keys" style="margin-top:20px">
+  <span><i class="c-sowu"></i>Stowarzyszenie Obywatelskie w Ursusie (SOwU)</span>
+  <span><i class="c-bizu"></i>Bezpieczny i Zielony Ursus (BiZU)</span>
+  <span><i class="c-pis"></i>Prawo i Sprawiedliwość (PiS)</span>
+  <span><i class="c-ko"></i>Koalicja Obywatelska (KO)</span>
+ </div>
+ <details style="margin-top:28px">
+  <summary>Pełna treść stanowiska przyjętego przez radę</summary>
+  <p>Rada Dzielnicy Ursus m.st. Warszawy stoi na stanowisku, że budowa targowiska przy ul. Traktorzystów jest inwestycją celową i oczekiwaną, odpowiadającą na potrzeby dynamicznie rozwijającej się dzielnicy Ursus oraz jej mieszkańców.</p>
+  <p><b>Uzasadnienie:</b></p>
+  <p>Rada Dzielnicy Ursus jako organ lokalnego samorządu działa na rzecz równomiernego rozwoju całej Dzielnicy, dlatego z niepokojem dostrzega próby zablokowania długofalowych działań zaplanowanych na rzecz poprawy bezpieczeństwa i standardu życia mieszkańców. Rada Dzielnicy potwierdza, że zmiana funkcji bazarku przy ul. Gierdziejewskiego na powiększony park, oraz budowa targowiska przy ul. Traktorzystów wraz z przebudową skrzyżowania ulic Traktorzystów/Al. Czerwca 1989r/ Świerszcza/ Szamoty, jest zasadna i potrzebna.</p>
+  <p>Ursus jest jedną z najdynamiczniej rozwijających się dzielnic Warszawy i w najbliższych latach liczba jego mieszkańców przekroczy 100 tysięcy osób. W związku z tym istnieje potrzeba zapewnienia odpowiedniej infrastruktury handlowej, odpowiadającej potrzebom stale rosnącej społeczności lokalnej. Radni uważają, że Ursus potrzebuje nowoczesnego, funkcjonalnego i dobrze zorganizowanego targowiska, pełniącego również funkcje społeczno-kulturalne.</p>
+  <p>Planowana inwestycja będzie służyć wszystkim mieszkańcom dzielnicy, w szczególności mieszkańcom południowej części Ursusa oraz największego w niedalekiej przyszłości osiedla Szamoty. Warto podkreślić, że teren przeznaczony pod realizację nowego targowiska jest około dwukrotnie większy od powierzchni obecnego bazarku przy ul. Gierdziejewskiego. W ramach inwestycji przewidziano budowę pawilonów handlowych oraz zadaszonych miejsc do prowadzenia handlu i odpowiednich do dużego ruchu pomieszczeń sanitarnych. Powstaną również legalne miejsca parkingowe przeznaczone zarówno dla sprzedających, jak i klientów. Obiekt będzie mógł pełnić także funkcje społeczne, stanowiąc przestrzeń do organizacji wydarzeń i przedsięwzięć skierowanych do mieszkańców dzielnicy, np. targów śniadaniowych, wyprzedaży garażowych czy wydarzeń o charakterze kulturalnym.</p>
+  <p>Rada Dzielnicy stwierdza również konieczność przebudowy skrzyżowania ul. Traktorzystów z Al. Czerwca 1976 nie tylko na potrzeby zwiększonego ruchu w sobotnie dni handlu, ale również dla poprawy przepustowości w pozostałe dni. Rada Dzielnicy stoi na stanowisku, że realizacja targowiska musi być ściśle skoordynowana z przebudową tego skrzyżowania. Zrezygnowanie z budowy nowego targowiska spowoduje, że Dzielnica straci wpływ na decyzję o terminie przebudowy skrzyżowania Traktorzystów/Al. Czerwca 1989r, jako że zarządzanie tymi ulicami powiatowymi należy do ZDM.</p>
+  <p>Wart przypomnienia jest fakt, że w dniu 3 lipca 2014 r. Rada m.st. Warszawy uchwaliła miejscowy plan zagospodarowania przestrzennego terenów poprzemysłowych w rejonie ul. Orłów Piastowskich – część I. Zgodnie z ustaleniami planu teren obecnego bazaru przy ul. Gierdziejewskiego przeznaczony jest docelowo pod funkcję zieleni urządzonej o charakterze parkowym. Na etapie sporządzania planu jego projekt został pozytywnie zaopiniowany przez Radę Dzielnicy bez głosów przeciwnych. Powiększony park będzie największym parkiem w naszej dzielnicy umożliwiającym wypoczynek i rekreację wszystkich mieszkańców, szczególnie z najbliższych osiedli. Należy zauważyć, że Ursus jest dzielnicą o stosunkowo niewielkiej ilości terenów zielonych przypadających na jednego mieszkańca i dotychczasowe działania Radnych od wielu lat prowadziły do rezerwowania w planach miejscowych oraz wspierania powstawania nowych miejsc rekreacji i wypoczynku.</p>
+  <p>Obecnie Rada Dzielnicy Ursus z niepokojem odnotowuje próby politycznego wykorzystania zaniepokojenia mieszkańców związanego z projektowanymi zmianami. Próby zatrzymania realizowanych od kilku lat projektów powiększenia parku czy budowy nowego targowiska wraz z przebudową skrzyżowania, prowadzące do pogorszenia bezpieczeństwa drogowego czy braku poprawy komfortu życia i wypoczynku, muszą spotkać się ze zdecydowanym sprzeciwem Rady Dzielnicy.</p>
+  <p>Jednocześnie Rada Dzielnicy Ursus zwraca uwagę, że zaplanowane działania muszą być wprowadzane stopniowo, etapami, przy transparentnym informowaniu mieszkańców i interesariuszy zmian. Rada Dzielnicy stoi na stanowisku, że warunkiem społecznej akceptacji wdrażanych projektów jest szeroko dostępna pełna wiedza o kolejnych etapach realizowanych zadań.</p>
+ </details>
 </div></section>
 
 <section class="band prop" id="propozycja"><div class="wrap pgrid">
