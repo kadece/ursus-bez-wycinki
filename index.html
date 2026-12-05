@@ -10,6 +10,11 @@
 <meta property="og:title" content="Ursus: park bez wycinki">
 <meta property="og:description" content="Więcej zieleni bez wycinki, bez przenoszenia drogi i bez likwidacji bazaru. Propozycja mieszkańców Ursusa.">
 <meta property="og:locale" content="pl_PL">
+<meta property="og:image" content="https://kadece.github.io/ursus-bez-wycinki/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Bazar zostaje. Drzewa zostają. Mapa propozycji mieszkańców: 8,2 ha zieleni, 0 drzew do wycinki.">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -81,8 +86,6 @@ nav a{text-decoration:none;font-size:15px;font-weight:500;padding:10px 0}nav a:h
 .bld{fill:var(--bld)}.parcels{fill:none;stroke:var(--parcel);stroke-width:1}
 .roads path{fill:none;stroke:var(--road);stroke-linecap:round;stroke-linejoin:round}
 .r1{stroke-width:16}.r2{stroke-width:13}.r3{stroke-width:7}
-.rl{fill:none;stroke:var(--mute);stroke-width:2.5;stroke-dasharray:10 6;opacity:.5}
-.trees circle{fill:var(--tree);opacity:.75;transition:fill .4s,opacity .4s}
 .hb{fill:color-mix(in srgb,var(--amber) 16%,transparent)}.hl{stroke:var(--amber);stroke-width:2.5}
 .bz{fill:url(#hatch);stroke:var(--amber);stroke-width:2.5;transition:opacity .4s}
 .pr{fill:color-mix(in srgb,var(--red) 26%,transparent);stroke:var(--red);stroke-width:3;stroke-linejoin:round}
@@ -101,7 +104,6 @@ nav a{text-decoration:none;font-size:15px;font-weight:500;padding:10px 0}nav a:h
 [data-s=office] .nr,[data-s=loss] .nr,[data-s=both] .nr{opacity:1}
 [data-s=ours] .lr,[data-s=both] .lr{opacity:1}
 [data-s=loss] .corr{opacity:1}
-[data-s=loss] .trees .nt{fill:var(--red);opacity:1}
 [data-s=office] .bz,[data-s=loss] .bz{opacity:.35}
 [data-s=both] .pp{fill:none;stroke-dasharray:7 5}
 [data-s=loss] .lp .pp{fill:none}
@@ -153,7 +155,6 @@ nav a{text-decoration:none;font-size:15px;font-weight:500;padding:10px 0}nav a:h
 .vnames li{display:flex;align-items:center;gap:10px;padding:10px 0;border-top:1px solid var(--line);color:var(--mute)}
 .vnames li:first-child{border-top:0}
 .vnames li b{color:var(--ink);font-weight:600}
-.vnames.no li b{color:var(--red)}
 .vnames li i{flex:none;width:11px;height:11px;border-radius:50%}
 .vnames li.grp{font:700 13px "Inter Tight",Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);padding:16px 0 6px}
 .vcard.dark .vnames li.grp{color:#9fc2ad}
@@ -241,7 +242,7 @@ footer h2{color:#fff;font-size:clamp(28px,4vw,46px)}footer h2 span{color:var(--l
  .tx text{font-size:20px}.t-ha{font-size:26px!important}
 }
 @media(max-width:560px){.bento{grid-template-columns:minmax(0,1fr)}.tl{grid-template-columns:minmax(0,1fr)}nav .hide{display:none}.stat{padding:16px}table{font-size:13px}.vgrid{grid-template-columns:minmax(0,1fr)}}
-@media(prefers-reduced-motion:reduce){.lp,.lr,.nr,.corr,.tx text,.bz,.step .card,.trees circle{transition:none}}
+@media(prefers-reduced-motion:reduce){.lp,.lr,.nr,.corr,.tx text,.bz,.step .card{transition:none}}
 </style>
 </head>
 <body>
@@ -329,7 +330,7 @@ footer h2{color:#fff;font-size:clamp(28px,4vw,46px)}footer h2 span{color:var(--l
    <div class="step" data-s="loss" id="s-loss"><div class="card">
     <div class="tag"><i style="background:var(--red)"></i>Koszt</div>
     <h3>Przeniesiona jezdnia to pas wycinki przez środek&nbsp;parku</h3>
-    <p>Większa część <b>zadrzewionego korytarza między Warszawską a Posagiem 7 Panien</b> zostanie wycięta pod przeniesienie Nowo-Gierdziejewskiego. To <b>ponad 200 drzew</b>, w tym duże, wieloletnie okazy. Park zostanie przecięty ulicą, a w najgorszym scenariuszu jego południowa część skurczy się do <b>4,2 ha</b> w trzech kawałkach. Nowe nasadzenia dadzą tyle cienia co dzisiejsze drzewa dopiero za kilkadziesiąt&nbsp;lat.</p>
+    <p>Większa część <b>zadrzewionego korytarza między Warszawską a Posagiem 7 Panien</b> zostanie wycięta pod przeniesienie Nowo-Gierdziejewskiego. To <b>ponad 200 drzew</b>, w tym duże, wieloletnie okazy. Park zostanie przecięty ulicą, a jego południowa część (ok. <b>5,5 ha</b>) zostanie podzielona na trzy kawałki. Nowe nasadzenia dadzą tyle cienia co dzisiejsze drzewa dopiero za kilkadziesiąt&nbsp;lat.</p>
    </div></div>
    <div class="step" data-s="ours" id="s-ours"><div class="card">
     <div class="tag"><i style="background:var(--red)"></i>Nasza propozycja</div>
@@ -339,7 +340,7 @@ footer h2{color:#fff;font-size:clamp(28px,4vw,46px)}footer h2 span{color:var(--l
    <div class="step" data-s="both" id="s-both"><div class="card">
     <div class="tag"><i style="background:linear-gradient(90deg,var(--red) 50%,var(--vio) 50%)"></i>Porównanie</div>
     <h3>Więcej zieleni, tyle samo nowej, zero&nbsp;wycinki</h3>
-    <p>Nasz wariant daje <b>ok. 8,2 ha</b> zieleni, a plan urzędu ok. 7,8 ha. Obie propozycje dodają około 1,6 ha nowych terenów zielonych, ale nasza nie wymaga przenoszenia drogi za dziesiątki milionów ani likwidacji bazaru. Wymaga za to wykupu jednej działki. Obrysy dopasowaliśmy do granic działek&nbsp;ewidencyjnych.</p>
+    <p>Nasz wariant daje <b>ok. 8,2 ha</b> zieleni, a plan urzędu ok. 7,8 ha. Obie propozycje dodają około 1,7 ha nowych terenów zielonych, ale nasza nie wymaga przenoszenia drogi za dziesiątki milionów ani likwidacji bazaru. Wymaga za to wykupu jednej działki. Obrysy dopasowaliśmy do granic działek&nbsp;ewidencyjnych.</p>
    </div></div>
   </div>
  </div>
@@ -466,8 +467,8 @@ footer h2{color:#fff;font-size:clamp(28px,4vw,46px)}footer h2 span{color:var(--l
  <div>
   <h3>Bilans&nbsp;zieleni</h3>
   <div class="bars">
-   <div class="bar r"><div class="lab"><span>Nasza propozycja</span><span>≈ 8,2 ha</span></div><div class="track"><div style="width:80.0%"></div><div class="ex" style="width:20.0%"></div></div></div>
-   <div class="bar p"><div class="lab"><span>Plan urzędu</span><span>≈ 7,8 ha</span></div><div class="track"><div style="width:75.2%"></div><div class="ex" style="width:19.6%"></div></div></div>
+   <div class="bar r"><div class="lab"><span>Nasza propozycja</span><span>≈ 8,2 ha</span></div><div class="track"><div style="width:79.3%"></div><div class="ex" style="width:20.7%"></div></div></div>
+   <div class="bar p"><div class="lab"><span>Plan urzędu</span><span>≈ 7,8 ha</span></div><div class="track"><div style="width:74.4%"></div><div class="ex" style="width:20.7%"></div></div></div>
   </div>
   <div class="keys"><span><i></i>zieleń istniejąca</span><span><i class="o"></i>nowa zieleń</span></div>
   <table>
@@ -486,7 +487,7 @@ footer h2{color:#fff;font-size:clamp(28px,4vw,46px)}footer h2 span{color:var(--l
   <p class="note" style="margin-top:10px">* Działka należy do Ronsona i wymagałaby wykupu przez&nbsp;miasto.</p>
   <details><summary>Jak liczyliśmy powierzchnie</summary>
    <p>Obrysy obu wariantów dopasowaliśmy do granic działek ewidencyjnych z usługi ULDK (GUGiK). Działki leżące w większości w zaznaczonym obszarze wliczyliśmy w całości. Działki tylko częściowo objęte propozycją przycięliśmy wzdłuż wyprostowanej linii zaznaczenia, teren bazaru zawsze wyłączaliśmy z naszego wariantu, a z obu wariantów odjęliśmy jezdnie ulic, które zostają (Warszawska, Czerwona Droga, Jagiełły). W wariancie urzędu stara Gierdziejewskiego jest liczona jako park, zgodnie z założeniem planu, choć według radnego dzielnicy nie da się jej usunąć w całości. Park przy ul. Wolności liczymy tak samo w obu&nbsp;wariantach.</p>
-   <p>Wyniki są przybliżone (ok. ±5%) i nie zastępują pomiaru geodezyjnego. Przyrost zieleni w planie urzędu (ok. 1,6 ha, z ok. 5 do 6,6 ha w południowej części Eko Parku) podajemy według danych radnego&nbsp;dzielnicy.</p>
+   <p>Wyniki są przybliżone (ok. ±5%) i nie zastępują pomiaru geodezyjnego. Przyrost zieleni w planie urzędu (ok. 1,7 ha) podajemy według danych radnego&nbsp;dzielnicy.</p>
   </details>
  </div>
 </div></section>
@@ -517,6 +518,7 @@ footer h2{color:#fff;font-size:clamp(28px,4vw,46px)}footer h2 span{color:var(--l
   <li><b>Listopad 2025</b>Analizy ruchu kierują część ruchu na ul. Taylora, zbudowaną tylko w wersji tymczasowej.</li>
   <li><b>Czerwiec 2026</b>Stołeczny Zarząd Rozbudowy Miasta zapowiada wniosek o decyzję środowiskową.</li>
   <li><b>Jesień 2026</b>Ponad 3000 podpisów pod petycją #BazarekZostaje trafia do radnych miasta.</li>
+  <li><b>3 grudnia 2026</b>Rada Dzielnicy Ursus głosami 14 do 7 przyjmuje stanowisko popierające przeniesienie bazaru na Traktorzystów.</li>
   <li class="f"><b>~2027</b>Możliwy przetarg na budowę drogi.</li>
   <li class="f"><b>do 2029</b>Planowana realizacja Nowo-Gierdziejewskiego.</li>
   <li class="f"><b>2030–2031</b>Planowana przeprowadzka bazaru na Traktorzystów.</li>
